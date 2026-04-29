@@ -1,0 +1,9 @@
+*.jpg
+*.jpeg
+*.png
+*.psd
+*.xcf
+.DS_Store
+*.venv
+images_backup
+DEPLOYMENT_GUIDE.md
